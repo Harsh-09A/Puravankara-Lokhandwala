@@ -614,6 +614,13 @@ figure.snip1113 {
   border-radius: 20px;
 }
 
+@media screen and (max-width: 600px) {
+  figure.snip1113 {
+    min-width: 90%;
+    max-width: 100%;
+  }
+}
+
 figure.snip1113 * {
   -webkit-box-sizing: border-box;
   box-sizing: border-box;
