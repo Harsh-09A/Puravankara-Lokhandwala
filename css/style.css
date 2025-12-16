@@ -111,10 +111,13 @@ main {
 
 @media screen and (max-width: 600px) {
   .carousel-item .banner1 {
-    content: url("../img/banners/mobile_banner1.jpg");
+    content: url("../img/banners/mobile_banner1.png");
   }
   .carousel-item .banner2 {
-    content: url("../img/banners/mobile_banner2.jpg");
+    content: url("../img/banners/mobile_banner2.png");
+  }
+  .carousel-item .banner3 {
+    content: url("../img/banners/mobile_banner3.png");
   }
 }
 
@@ -560,12 +563,20 @@ main {
 
 /* .pricing-section  */
 
+.pricing-section {
+  padding: 4rem 0;
+  background-color: var(--colorPrimary);
+}
+#configuration_section .section-heading {
+  color: var(--colorWhite);
+}
+
 .pricing-card {
   text-align: center;
   padding: 2rem;
   border-radius: 10px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-  transition: var(--transition);
+  transition: all 0.3s ease-in-out;
   background-color: white;
   height: 100%;
   border: 2px solid var(--colorPrimary);
@@ -910,6 +921,15 @@ figure.snip1113 h4 {
   position: relative;
   overflow: hidden;
 }
+@media screen and (max-width: 600px) {
+  .location-card {
+    flex-direction: column;
+    align-items: start;
+  }
+  .location-icon {
+    margin-bottom: 10px;
+  }
+}
 
 .location-card::before {
   content: "";
@@ -1055,7 +1075,7 @@ figure.snip1113 h4 {
 /* About */
 #about_section {
   background-color: var(--colorPrimary);
-  background: url("../img/extras/layer01.jpg") repeat #272727;
+  /* background: url("../img/extras/layer01.jpg") repeat #272727; */
 
   background-repeat: repeat;
   /* background-size: cover; */
@@ -1096,8 +1116,12 @@ figure.snip1113 h4 {
 .submit-btn:hover,
 .submit-btn:focus-visible,
 .submit-btn:active {
-  background-color: var(--colorSecondary) !important;
+  background-color: var(--colorWhite) !important;
   border: none !important;
+  color: var(--colorPrimary) !important;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
 }
 .carousel-indicators button {
   width: 10px !important;

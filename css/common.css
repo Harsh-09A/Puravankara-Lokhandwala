@@ -63,6 +63,9 @@
 .action-footer li {
   border-left: 1px solid var(--colorBlack);
 }
+.action-footer li a {
+  color: var(--colorWhite);
+}
 
 .action-footer li:first-child {
   border-left: none !important;
@@ -101,7 +104,7 @@
 }
 
 #thanku_section h2 {
-  font-family: MyCustomFont;
+  font-family: "Trajan_Pro_Bold";
   letter-spacing: 0.1em;
   font-size: 5em;
 }
@@ -121,5 +124,10 @@
 }
 .read_more2 {
   cursor: pointer;
-  color: var(--colorPrimary);
+  color: var(--colorTertiary);
+}
+
+.policy_links a {
+  cursor: pointer;
+  color: var(--colorTertiary);
 }
