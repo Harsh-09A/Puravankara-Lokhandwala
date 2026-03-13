@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -80,7 +80,7 @@
         <div class="container-fluid">
           <a class="navbar-brand" href="index.html">
             <img
-              src="img/logo/logo.svg"
+              src="img/logo/logo.png"
               alt="Logo"
               height="50px"
               style="padding-left: 10%" />
@@ -191,21 +191,21 @@
               <img
                 class="d-block w-100 banner1"
                 width="100%"
-                src="img/banners/desktop_banner1.png"
+                src="img/banners/desktop_banner_01.jpg"
                 alt="Banner1" />
             </div>
             <div class="carousel-item">
               <img
                 class="d-block w-100 banner2"
                 width="100%"
-                src="img/banners/desktop_banner2.png"
+                src="img/banners/desktop_banner_02.jpg"
                 alt="Banner2" />
             </div>
             <div class="carousel-item">
               <img
                 class="d-block w-100 banner3"
                 width="100%"
-                src="img/banners/desktop_banner3.png"
+                src="img/banners/desktop_banner_03.jpg"
                 alt="Banner3" />
             </div>
           </div>
@@ -234,7 +234,7 @@
         <div class="background_img"></div>
         <div class="section_heading">
           <h2 class="section-heading text-center text-uppercase">
-            Welcome To Puravankara Lokhandwala
+            Welcome To Purva Estrella
           </h2>
         </div>
 
@@ -242,7 +242,7 @@
           <div class="col-12 col-md-5">
             <div class="overview_img">
               <img
-                src="./img/overview/overview.webp"
+                src="./img/overview/overview.jpg"
                 alt=""
                 width="100%"
                 height="400px" />
@@ -729,7 +729,7 @@
                     </span>
                   </div>
                   <button
-                    onclick="toggleContent('dots8','more8', 'myBtn8')"
+                    onclick="toggleContent('dots8', 'more8', 'myBtn8')"
                     class="read_more"
                     id="myBtn8">
                     Read More
@@ -788,7 +788,11 @@
                             name="contact_number"
                             pattern="[0-9]{10}"
                             placeholder="Phone Number"
-                            oninvalid="setCustomValidity('Please enter a valid phone number. e.g., 12345-67890')"
+                            oninvalid="
+                              setCustomValidity(
+                                'Please enter a valid phone number. e.g., 12345-67890',
+                              )
+                            "
                             oninput="setCustomValidity('')"
                             required />
                         </div>
@@ -899,7 +903,7 @@
             <br />
             <span
               class="read_more2"
-              onclick="toggleContent('dots20','more20', 'myBtn20')"
+              onclick="toggleContent('dots20', 'more20', 'myBtn20')"
               id="myBtn20">
               Read More
             </span>
@@ -959,7 +963,7 @@
           <!-- Modal Body -->
           <div class="modal-body">
             <div class="container text-center modal-logo">
-              <img src="img/logo/logo.svg" alt="" height="80px" />
+              <img src="img/logo/logo.png" alt="" height="80px" />
 
               <p class="mt-2">Register Here And Avail The Best Offers!!</p>
             </div>
@@ -1012,7 +1016,11 @@
                         maxlength="10"
                         pattern="[0-9]{10}"
                         placeholder="Phone Number *"
-                        oninvalid="setCustomValidity('Please enter a valid phone number. e.g., 12345-67890')"
+                        oninvalid="
+                          setCustomValidity(
+                            'Please enter a valid phone number. e.g., 12345-67890',
+                          )
+                        "
                         oninput="setCustomValidity('')"
                         required />
                     </div>

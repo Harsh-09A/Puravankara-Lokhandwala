@@ -95,14 +95,14 @@ header {
 
 /* Navbar Ends */
 
-main {
+/* main {
   margin-top: 80px;
-}
+} */
 
 /* Slider */
 .carousel {
   overflow: hidden !important;
-  max-height: calc(100vh - 80px);
+  /* max-height: calc(100vh - 80px); */
 }
 
 .carousel-indicators .active {
@@ -111,13 +111,13 @@ main {
 
 @media screen and (max-width: 600px) {
   .carousel-item .banner1 {
-    content: url("../img/banners/mobile_banner1.png");
+    content: url("../img/banners/mobile_banner_01.jpg");
   }
   .carousel-item .banner2 {
-    content: url("../img/banners/mobile_banner2.png");
+    content: url("../img/banners/mobile_banner_02.jpg");
   }
   .carousel-item .banner3 {
-    content: url("../img/banners/mobile_banner3.png");
+    content: url("../img/banners/mobile_banner_03.jpg");
   }
 }
 
@@ -546,7 +546,8 @@ main {
   border-radius: 20px;
   padding: 7px;
   background-color: #f1f1f1;
-  box-shadow: rgba(14, 30, 37, 0.5) 0px 2px 4px 0px,
+  box-shadow:
+    rgba(14, 30, 37, 0.5) 0px 2px 4px 0px,
     rgba(14, 30, 37, 0.5) 0px 2px 16px 0px;
   /* box-shadow: rgba(100, 100, 111, 0.726) 0px 7px 29px 0px; */
   /* box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset; */
