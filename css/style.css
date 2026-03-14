@@ -93,6 +93,18 @@ header {
   }
 }
 
+/*  */
+
+@media screen and (min-width: 1000px) {
+  .mobileview {
+    display: none;
+  }
+}
+
+.head_call_btn {
+  color: var(--colorSecondary);
+}
+
 /* Navbar Ends */
 
 /* main {
