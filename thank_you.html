@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -205,12 +205,15 @@
               <li>
                 Project Registered under Government of India RERA Act 2016
               </li>
-              <li>RERA Project Registration No:- -- -- -- --</li>
+              <li>RERA Project Registration No:- PM1180002502319</li>
               <li>
                 Government RERA Authorised Advertiser's Registration No:- -- --
                 -- --
               </li>
-              <li><b>Site Address: </b> -- -- -- --</li>
+              <li>
+                <b>Site Address: </b> Purva Estrella Sales Lounge, Lokhandwala
+                Circle, Andheri West, Mumbai 400053.
+              </li>
             </ul>
           </small>
         </div>
@@ -239,7 +242,7 @@
             <br />
             <span
               class="read_more2"
-              onclick="toggleContent('dots20','more20', 'myBtn20')"
+              onclick="toggleContent('dots20', 'more20', 'myBtn20')"
               id="myBtn20">
               Read More
             </span>
@@ -352,7 +355,11 @@
                         maxlength="10"
                         pattern="[0-9]{10}"
                         placeholder="Phone Number *"
-                        oninvalid="setCustomValidity('Please enter a valid phone number. e.g., 12345-67890')"
+                        oninvalid="
+                          setCustomValidity(
+                            'Please enter a valid phone number. e.g., 12345-67890',
+                          )
+                        "
                         oninput="setCustomValidity('')"
                         required />
                     </div>
